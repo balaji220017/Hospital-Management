@@ -1,0 +1,4 @@
+ECHO is on.
+Alice Smith 
+28 
+Allergy 
